@@ -1,0 +1,22 @@
+Rysert(TM) UpsertTree Developer Evaluation Terms
+Copyright 2026 Rysert LLC
+
+Rysert LLC grants the recipient a free, non-transferable license to run
+the proprietary RysertUpsertTree and RysertMemCache extensions for personal, development,
+evaluation and testing only. Native ClickHouse(R) table engines (such as the
+MergeTree family) are not restricted by these extension concurrency limits.
+Personal Edition runs with up to 4 vCPUs (logical CPUs) per proprietary engine
+with no expiration and no license file required. Email Developer licenses last
+90 days with up to 16 vCPUs (logical CPUs) per proprietary engine (8 for
+previously issued 8-vCPU licenses). Agent Trial licenses last 7 days with up
+to 16 vCPUs (logical CPUs) per proprietary engine.
+Only request a trial with authority to accept these terms. Do not circumvent
+trial limits. Use the email download for extended evaluation. No commercial
+production use, resale or redistribution of the proprietary extensions or
+license file is authorized. Request a new license to renew for free. After
+expiry you may continue to read, export, and run OPTIMIZE on existing data.
+Keep backups. This evaluation software is provided as is, without warranties
+to the extent permitted by law. See https://rysert.com/terms/ for full terms.
+
+These terms do not limit your rights in open-source components. See NOTICE
+and third-party-licenses for the applicable licenses and attributions.
