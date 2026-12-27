@@ -7,7 +7,7 @@
 ### Real-time upserts without `FINAL` — plus in-memory `RysertMemCache` — in one ClickHouse®-compatible server.
 
 [![Build](https://img.shields.io/badge/Build-26.12.5.12-0ea5e9?style=flat-square)](https://rysert.com/)
-[![Release](https://img.shields.io/badge/GitHub_Release-x86__64-10b981?style=flat-square)](https://github.com/rysert-llc/upserttree/releases/tag/v26.12.5.12-20261226)
+[![Release](https://img.shields.io/badge/GitHub_Release-x86__64-10b981?style=flat-square)](https://github.com/rysert-llc/upserttree/releases/tag/v26.12.5.12-20261227)
 [![ClickBench](https://img.shields.io/badge/ClickBench_100M-%2336%2F166_Hot_GM-8b5cf6?style=flat-square)](#-clickbench-100m-row-results)
 [![Website](https://img.shields.io/badge/Docs-rysert.com-f59e0b?style=flat-square)](https://rysert.com/docs/)
 
@@ -146,7 +146,7 @@ Rysert™ UpsertTree removes upstream crash-server / telemetry reporting so your
 
 ## 📦 Download Personal Edition (No License Required)
 
-Download the latest **Rysert™ UpsertTree** Linux `x86_64` binary (`26.12.5.12`) directly from [GitHub Releases (`v26.12.5.12-20261226`)](https://github.com/rysert-llc/upserttree/releases/tag/v26.12.5.12-20261226) or via [rysert.com/download](https://rysert.com/download/):
+Download the latest **Rysert™ UpsertTree** Linux `x86_64` binary (`26.12.5.12`) directly from [GitHub Releases (`v26.12.5.12-20261227`)](https://github.com/rysert-llc/upserttree/releases/tag/v26.12.5.12-20261227) or via [rysert.com/download](https://rysert.com/download/):
 
 - **Personal Edition**: **unlimited time**, up to **4 vCPUs (logical CPUs)** per proprietary engine, **no form / no email / no license file required**.
 - **90-Day Developer Edition**: same binary, unlocked up to **16 vCPUs (logical CPUs)** per proprietary engine with a free license from [rysert.com/download](https://rysert.com/download/).
@@ -154,9 +154,9 @@ Download the latest **Rysert™ UpsertTree** Linux `x86_64` binary (`26.12.5.12`
 
 | Arch | Archive | SHA-256 |
 | :--- | :--- | :--- |
-| **`x86_64`** *(26.12.5.12 update 3, 2026-12-26)* | [`upserttree-personal-26.12.5.12-linux-x86_64-d49f3a1ac7a3dd15.tar.gz`](https://github.com/rysert-llc/upserttree/releases/download/v26.12.5.12-20261226/upserttree-personal-26.12.5.12-linux-x86_64-d49f3a1ac7a3dd15.tar.gz) | `d49f3a1ac7a3dd15cd1ca6d965259fe02eabdcf980a4b18a13fd341d0c4b6a45` |
+| **`x86_64`** *(26.12.5.12 update 4, 2026-12-27)* | [`upserttree-personal-26.12.5.12-linux-x86_64-ba50e27460a9632d.tar.gz`](https://github.com/rysert-llc/upserttree/releases/download/v26.12.5.12-20261227/upserttree-personal-26.12.5.12-linux-x86_64-ba50e27460a9632d.tar.gz) | `ba50e27460a9632ddd13cbcb4d69f533af9cf761498dece5d7d876a64c80015b` |
 
-Verify checksums with [`SHA256SUMS`](https://github.com/rysert-llc/upserttree/releases/download/v26.12.5.12-20261226/SHA256SUMS) before running:
+Verify checksums with [`SHA256SUMS`](https://github.com/rysert-llc/upserttree/releases/download/v26.12.5.12-20261227/SHA256SUMS) before running:
 
 > **Note on `arm64`:** `arm64` builds are **temporarily unmaintained** while we focus engineering resources on `x86_64`.
 
@@ -268,7 +268,7 @@ Report both results and the expiry time, then clean up.
 
 | Edition | Duration | CPU Limit (per proprietary engine) | How to Get |
 | :--- | :--- | :--- | :--- |
-| **Personal Edition** *(no license)* | **Unlimited** | Up to 4 vCPUs (logical CPUs) | [GitHub Release](https://github.com/rysert-llc/upserttree/releases/tag/v26.12.5.12-20261226) or [rysert.com/download](https://rysert.com/download/) |
+| **Personal Edition** *(no license)* | **Unlimited** | Up to 4 vCPUs (logical CPUs) | [GitHub Release](https://github.com/rysert-llc/upserttree/releases/tag/v26.12.5.12-20261227) or [rysert.com/download](https://rysert.com/download/) |
 | **Instant Trial** *(this repo)* | **7 days** | Up to 16 vCPUs (logical CPUs) | Run `scripts/try-upserttree.py` (no email) |
 | **Developer Edition** | **90 days** *(free renewal)* | Up to 16 vCPUs (logical CPUs) | [rysert.com/download](https://rysert.com/download/) |
 
